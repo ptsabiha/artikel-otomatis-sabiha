@@ -2,6 +2,39 @@
   "keterangan": "Dibuat otomatis oleh alat/siapkan.mjs. Jangan diubah tangan.",
   "artikel": [
     {
+      "id": "2026-11-30-1900-operator-sekolah-pergi-data-tidak-ada-yang-pegang",
+      "judul": "Operator Sekolah Mengundurkan Diri dan Tak Ada yang Paham Datanya",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-11-30T19:00:00+07:00",
+      "hash": "474e3e28d365ab97",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "0e69c763ac31a460",
+      "batal": false
+    },
+    {
+      "id": "2026-11-30-1200-jadwal-tka-sd-smp-2027-persiapan-yayasan",
+      "judul": "Jadwal TKA SD dan SMP 2027 Sudah Keluar: Persiapan untuk Yayasan",
+      "kategori": "isu-pendidikan",
+      "terbit": "2026-11-30T12:00:00+07:00",
+      "hash": "2c3983b4a2a2e214",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "94c5c739fbd88e4d",
+      "batal": false
+    },
+    {
+      "id": "2026-11-30-0700-orientasi-guru-baru-semester-genap",
+      "judul": "Orientasi Tiga Hari untuk Guru Baru Menyambut Semester Genap",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-11-30T07:00:00+07:00",
+      "hash": "6ec757d88c6a11e9",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "be09274e37f8ed88",
+      "batal": false
+    },
+    {
       "id": "2026-11-29-1900-guru-senior-menolak-administrasi-digital",
       "judul": "Guru Senior Menolak Administrasi Digital: Cara Mengajak Tanpa Memaksa",
       "kategori": "manajemen-yayasan",
