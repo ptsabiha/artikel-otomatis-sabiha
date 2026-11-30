@@ -2,6 +2,39 @@
   "keterangan": "Dibuat otomatis oleh alat/siapkan.mjs. Jangan diubah tangan.",
   "artikel": [
     {
+      "id": "2026-12-01-1900-gaji-guru-telat-kas-yayasan-menipis",
+      "judul": "Gaji Guru Telat karena Kas Menipis: Langkah Yayasan Sebelum Kepercayaan Guru Hilang",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-01T19:00:00+07:00",
+      "hash": "b761ca81b922b5b5",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "3b49381a8ab54642",
+      "batal": false
+    },
+    {
+      "id": "2026-12-01-1200-tpg-guru-non-asn-cair-bulanan-tugas-yayasan",
+      "judul": "TPG Guru Non-ASN Rp2 Juta Cair Bulanan: Tugas Yayasan agar Data Guru Aman",
+      "kategori": "isu-pendidikan",
+      "terbit": "2026-12-01T12:00:00+07:00",
+      "hash": "38694abee196b07b",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "e7d95178e39592d9",
+      "batal": false
+    },
+    {
+      "id": "2026-12-01-0700-satu-pintu-informasi-kebijakan-guru",
+      "judul": "Satu Pintu Informasi Kebijakan: Cara Yayasan Menjaga Guru dari Kabar Simpang Siur",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-01T07:00:00+07:00",
+      "hash": "c641507c14eab06a",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "9713f80ca3b5ed57",
+      "batal": false
+    },
+    {
       "id": "2026-11-30-1900-operator-sekolah-pergi-data-tidak-ada-yang-pegang",
       "judul": "Operator Sekolah Mengundurkan Diri dan Tak Ada yang Paham Datanya",
       "kategori": "manajemen-yayasan",
