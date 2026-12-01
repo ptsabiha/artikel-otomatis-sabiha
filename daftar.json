@@ -2,6 +2,39 @@
   "keterangan": "Dibuat otomatis oleh alat/siapkan.mjs. Jangan diubah tangan.",
   "artikel": [
     {
+      "id": "2026-12-02-1900-pengurus-berganti-serah-terima-yayasan",
+      "judul": "Pengurus Berganti, Berkas dan Akses Tertinggal di Orang Lama: Cara Serah Terima Yayasan",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-02T19:00:00+07:00",
+      "hash": "5fc87e045f928f00",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "33e48ff23bf9794e",
+      "batal": false
+    },
+    {
+      "id": "2026-12-02-1200-kabar-pengangkatan-guru-swasta-cek-dulu",
+      "judul": "Kabar Pengangkatan Guru Swasta Ramai di Medsos: Cara Yayasan Memilah yang Resmi",
+      "kategori": "isu-pendidikan",
+      "terbit": "2026-12-02T12:00:00+07:00",
+      "hash": "30792d8eff03a908",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "b847869120702689",
+      "batal": false
+    },
+    {
+      "id": "2026-12-02-0700-laporan-tahunan-yayasan-untuk-pembina",
+      "judul": "Laporan Tahunan Yayasan untuk Pembina: Isi, Tenggat, dan Cara Menyusunnya",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-02T07:00:00+07:00",
+      "hash": "7762a85aed00b6a7",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "97392a6bfdab0a7b",
+      "batal": false
+    },
+    {
       "id": "2026-12-01-1900-gaji-guru-telat-kas-yayasan-menipis",
       "judul": "Gaji Guru Telat karena Kas Menipis: Langkah Yayasan Sebelum Kepercayaan Guru Hilang",
       "kategori": "manajemen-yayasan",
