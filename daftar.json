@@ -2,6 +2,39 @@
   "keterangan": "Dibuat otomatis oleh alat/siapkan.mjs. Jangan diubah tangan.",
   "artikel": [
     {
+      "id": "2026-12-03-1900-guru-terbaik-izin-ikut-seleksi-cpns",
+      "judul": "Guru Terbaik Minta Izin Ikut Seleksi CPNS: Cara Yayasan Menyikapinya",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-03T19:00:00+07:00",
+      "hash": "ab3254e464148a1d",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "0934feddaff15136",
+      "batal": false
+    },
+    {
+      "id": "2026-12-03-1200-formasi-cpns-guru-siapa-saja-yayasan-menyiapkan",
+      "judul": "Kabar Formasi CPNS Guru: Yang Sudah Jelas dan Persiapan bagi Yayasan",
+      "kategori": "isu-pendidikan",
+      "terbit": "2026-12-03T12:00:00+07:00",
+      "hash": "dad00f6269c131f1",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "37c75b47ea4838a4",
+      "batal": false
+    },
+    {
+      "id": "2026-12-03-0700-tutup-buku-akhir-tahun-yayasan",
+      "judul": "Tutup Buku Akhir Tahun Yayasan: Lima Pemeriksaan Sebelum 31 Desember",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-03T07:00:00+07:00",
+      "hash": "66de980d96e4d1ab",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "cee7f233ebb7b4b0",
+      "batal": false
+    },
+    {
       "id": "2026-12-02-1900-pengurus-berganti-serah-terima-yayasan",
       "judul": "Pengurus Berganti, Berkas dan Akses Tertinggal di Orang Lama: Cara Serah Terima Yayasan",
       "kategori": "manajemen-yayasan",
