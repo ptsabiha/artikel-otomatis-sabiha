@@ -2,6 +2,39 @@
   "keterangan": "Dibuat otomatis oleh alat/siapkan.mjs. Jangan diubah tangan.",
   "artikel": [
     {
+      "id": "2026-12-04-1900-guru-tidak-tercatat-tunjangan-tertahan-data-tidak-cocok",
+      "judul": "Nama Guru Tidak Muncul di Daftar Tunjangan: Menelusuri Data yang Tidak Cocok",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-04T19:00:00+07:00",
+      "hash": "a7a8e74ffbf699d4",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "c1114eda8959281b",
+      "batal": false
+    },
+    {
+      "id": "2026-12-04-1200-pip-tk-dan-sekolah-gratis-yang-perlu-diketahui-yayasan",
+      "judul": "PIP untuk Murid TK dan Rencana Sekolah Gratis: Apa yang Perlu Dicatat Yayasan",
+      "kategori": "isu-pendidikan",
+      "terbit": "2026-12-04T12:00:00+07:00",
+      "hash": "9c8b47becc7fe47c",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "2762086d0bc088a7",
+      "batal": false
+    },
+    {
+      "id": "2026-12-04-0700-profil-google-maps-sekolah-yayasan",
+      "judul": "Profil Google Maps Sekolah: Cara Gratis Agar Calon Wali Murid Menemukan Yayasan Anda",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-04T07:00:00+07:00",
+      "hash": "89175ea685fd23b3",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "2084ebbd668bcb3a",
+      "batal": false
+    },
+    {
       "id": "2026-12-03-1900-guru-terbaik-izin-ikut-seleksi-cpns",
       "judul": "Guru Terbaik Minta Izin Ikut Seleksi CPNS: Cara Yayasan Menyikapinya",
       "kategori": "manajemen-yayasan",
