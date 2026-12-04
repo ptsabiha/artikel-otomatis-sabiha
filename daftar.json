@@ -2,6 +2,39 @@
   "keterangan": "Dibuat otomatis oleh alat/siapkan.mjs. Jangan diubah tangan.",
   "artikel": [
     {
+      "id": "2026-12-05-1900-uang-yayasan-dan-uang-pribadi-bercampur",
+      "judul": "Uang Yayasan dan Uang Pribadi Pengurus Bercampur: Kasus dan Cara Merapikannya",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-05T19:00:00+07:00",
+      "hash": "106b8f50a994d73c",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "990f26a1769e9eb4",
+      "batal": false
+    },
+    {
+      "id": "2026-12-05-1200-studio-guru-yang-perlu-dipahami-yayasan",
+      "judul": "Studio Guru Diluncurkan: Apa Artinya bagi Sekolah dan Yayasan Swasta",
+      "kategori": "isu-pendidikan",
+      "terbit": "2026-12-05T12:00:00+07:00",
+      "hash": "1fed23cc9bf659dd",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "897d1f74a0149d42",
+      "batal": false
+    },
+    {
+      "id": "2026-12-05-0700-cek-kesehatan-dokumen-legalitas-yayasan",
+      "judul": "Cek Kesehatan Dokumen Legalitas Yayasan: Daftar Periksa Akhir Tahun",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-05T07:00:00+07:00",
+      "hash": "3e1d3ed218320773",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "6c3710df6d605fff",
+      "batal": false
+    },
+    {
       "id": "2026-12-04-1900-guru-tidak-tercatat-tunjangan-tertahan-data-tidak-cocok",
       "judul": "Nama Guru Tidak Muncul di Daftar Tunjangan: Menelusuri Data yang Tidak Cocok",
       "kategori": "manajemen-yayasan",
