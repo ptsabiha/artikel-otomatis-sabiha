@@ -2,6 +2,39 @@
   "keterangan": "Dibuat otomatis oleh alat/siapkan.mjs. Jangan diubah tangan.",
   "artikel": [
     {
+      "id": "2026-12-06-1900-tiga-murid-pindah-sekaligus-di-tengah-semester",
+      "judul": "Tiga Murid Pindah Sekaligus di Tengah Semester: Cara Yayasan Menelusuri Sebabnya",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-06T19:00:00+07:00",
+      "hash": "3776edfcdd77af45",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "0d88a63f33b7761a",
+      "batal": false
+    },
+    {
+      "id": "2026-12-06-1200-sekolah-kekurangan-murid-yang-perlu-dipantau-yayasan",
+      "judul": "Sekolah Kekurangan Murid Jadi Sorotan Pemerintah: Yang Perlu Dipantau Yayasan",
+      "kategori": "isu-pendidikan",
+      "terbit": "2026-12-06T12:00:00+07:00",
+      "hash": "f572e20efb2fc11c",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "00057714a19e78f2",
+      "batal": false
+    },
+    {
+      "id": "2026-12-06-0700-menilai-kinerja-guru-yang-adil-di-yayasan",
+      "judul": "Menilai Kinerja Guru dengan Adil: Kerangka Sederhana untuk Yayasan",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-06T07:00:00+07:00",
+      "hash": "5683ad6d66900e4d",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "a0f77b80fb1ff467",
+      "batal": false
+    },
+    {
       "id": "2026-12-05-1900-uang-yayasan-dan-uang-pribadi-bercampur",
       "judul": "Uang Yayasan dan Uang Pribadi Pengurus Bercampur: Kasus dan Cara Merapikannya",
       "kategori": "manajemen-yayasan",
