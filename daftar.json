@@ -2,6 +2,39 @@
   "keterangan": "Dibuat otomatis oleh alat/siapkan.mjs. Jangan diubah tangan.",
   "artikel": [
     {
+      "id": "2026-12-07-1900-sekolah-kebanjiran-di-tengah-semester-langkah-awal",
+      "judul": "Sekolah Terendam Banjir di Tengah Semester: Langkah Awal untuk Yayasan",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-07T19:00:00+07:00",
+      "hash": "086c47ddc30f8f9e",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "af774267c9e0ff42",
+      "batal": false
+    },
+    {
+      "id": "2026-12-07-1200-aturan-karier-guru-baru-pelajaran-bagi-yayasan",
+      "judul": "Aturan Baru Karier Guru PNS: Apa Artinya bagi Yayasan Swasta?",
+      "kategori": "isu-pendidikan",
+      "terbit": "2026-12-07T12:00:00+07:00",
+      "hash": "2ee454329aa7b2bb",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "818c4905dd0ab2de",
+      "batal": false
+    },
+    {
+      "id": "2026-12-07-0700-daftar-periksa-yayasan-sebelum-libur-semester",
+      "judul": "Daftar Periksa Yayasan Sebelum Libur Akhir Semester",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-07T07:00:00+07:00",
+      "hash": "b6c72d4410c25b34",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "5020d65baa87a6f6",
+      "batal": false
+    },
+    {
       "id": "2026-12-06-1900-tiga-murid-pindah-sekaligus-di-tengah-semester",
       "judul": "Tiga Murid Pindah Sekaligus di Tengah Semester: Cara Yayasan Menelusuri Sebabnya",
       "kategori": "manajemen-yayasan",
