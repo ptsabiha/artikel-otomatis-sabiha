@@ -2,6 +2,39 @@
   "keterangan": "Dibuat otomatis oleh alat/siapkan.mjs. Jangan diubah tangan.",
   "artikel": [
     {
+      "id": "2026-12-09-1900-guru-kewalahan-administrasi-langkah-yayasan",
+      "judul": "Guru Kewalahan Urusan Administrasi: Kisah Sekolah dan Langkah Yayasan",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-09T19:00:00+07:00",
+      "hash": "8dff1ef38545ed79",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "391b9c200c31aa63",
+      "batal": false
+    },
+    {
+      "id": "2026-12-09-1200-penjurusan-sma-empat-rumpun-yang-disiapkan-yayasan",
+      "judul": "Penjurusan SMA Kembali Lewat Empat Rumpun: Yang Disiapkan Yayasan",
+      "kategori": "isu-pendidikan",
+      "terbit": "2026-12-09T12:00:00+07:00",
+      "hash": "2e60d857f73188fa",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "59c9c2cf96420b4a",
+      "batal": false
+    },
+    {
+      "id": "2026-12-09-0700-persiapan-akreditasi-sekolah-sepanjang-tahun",
+      "judul": "Persiapan Akreditasi Sekolah yang Tidak Menunggu Tim Datang",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-09T07:00:00+07:00",
+      "hash": "56ab08dc14158014",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "55a1366ba7cbac8d",
+      "batal": false
+    },
+    {
       "id": "2026-12-08-1900-wali-murid-protes-nilai-rapor-di-grup-wa",
       "judul": "Wali Murid Memprotes Nilai Rapor di Grup WA: Cara Menenangkan dan Menyelesaikannya",
       "kategori": "manajemen-yayasan",
