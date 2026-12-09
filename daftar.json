@@ -2,6 +2,39 @@
   "keterangan": "Dibuat otomatis oleh alat/siapkan.mjs. Jangan diubah tangan.",
   "artikel": [
     {
+      "id": "2026-12-10-1900-wali-murid-pindah-minta-uang-pangkal-kembali",
+      "judul": "Wali Murid Pindah dan Minta Uang Pangkal Kembali: Cara Yayasan Menyikapi",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-10T19:00:00+07:00",
+      "hash": "3dbc946675195bcf",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "069df99b02b4ff31",
+      "batal": false
+    },
+    {
+      "id": "2026-12-10-1200-kursus-luar-negeri-10-ribu-guru-bagi-yayasan",
+      "judul": "Kursus Singkat ke Luar Negeri untuk 10 Ribu Guru: Artinya bagi Yayasan",
+      "kategori": "isu-pendidikan",
+      "terbit": "2026-12-10T12:00:00+07:00",
+      "hash": "4cd6cdbf0e49a393",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "d160c5f4aa3fb18a",
+      "batal": false
+    },
+    {
+      "id": "2026-12-10-0700-slip-penghasilan-guru-gaji-yayasan-tunjangan",
+      "judul": "Slip Penghasilan Guru: Pisahkan Gaji Yayasan dan Tunjangan Pemerintah",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-10T07:00:00+07:00",
+      "hash": "4a838c9b471c576d",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "080252f275b50912",
+      "batal": false
+    },
+    {
       "id": "2026-12-09-1900-guru-kewalahan-administrasi-langkah-yayasan",
       "judul": "Guru Kewalahan Urusan Administrasi: Kisah Sekolah dan Langkah Yayasan",
       "kategori": "manajemen-yayasan",
