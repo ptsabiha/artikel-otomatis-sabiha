@@ -2,6 +2,39 @@
   "keterangan": "Dibuat otomatis oleh alat/siapkan.mjs. Jangan diubah tangan.",
   "artikel": [
     {
+      "id": "2026-12-11-1900-kas-kecil-sekolah-tidak-cocok-bendahara",
+      "judul": "Kas Kecil Sekolah Selisih Rp170.000: Cara Bendahara dan Pengurus Menyelesaikannya",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-11T19:00:00+07:00",
+      "hash": "7ebc7e5af0d8a04e",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "ae784bf2321cba5f",
+      "batal": false
+    },
+    {
+      "id": "2026-12-11-1200-pendidikan-inklusif-hari-disabilitas-yayasan",
+      "judul": "Pendidikan Inklusif di Hari Disabilitas: Yang Perlu Diketahui Yayasan",
+      "kategori": "isu-pendidikan",
+      "terbit": "2026-12-11T12:00:00+07:00",
+      "hash": "33b5c02789e7339e",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "b85570d7e2bc4745",
+      "batal": false
+    },
+    {
+      "id": "2026-12-11-0700-lima-angka-rencana-kerja-yayasan",
+      "judul": "Lima Angka Sederhana untuk Memandu Rencana Kerja Yayasan Tahun Depan",
+      "kategori": "manajemen-yayasan",
+      "terbit": "2026-12-11T07:00:00+07:00",
+      "hash": "c8e128178a40f81c",
+      "sampul": true,
+      "sampul_berkas": "sampul.jpg",
+      "sampul_kunci": "85426bb35d7ae9f3",
+      "batal": false
+    },
+    {
       "id": "2026-12-10-1900-wali-murid-pindah-minta-uang-pangkal-kembali",
       "judul": "Wali Murid Pindah dan Minta Uang Pangkal Kembali: Cara Yayasan Menyikapi",
       "kategori": "manajemen-yayasan",
